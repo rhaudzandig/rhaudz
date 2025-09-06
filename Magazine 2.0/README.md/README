@@ -1,0 +1,13 @@
+o Example README.md content:
+o # Tech & Lifestyle Weekly Magazine - Lab 2
+o **Name:** John Doe
+o **Student ID:** 12345678
+o **Design Choices:**
+o - Used a blue-orange gradient for the hero to match the brand’s
+vibrant style.
+o - Applied 'Playfair Display' for headings and 'Roboto' for body
+text.
+o - Added hover zoom effects on article images.
+o **Bonus Features:**
+o - Created a `contact.html` page with a styled form.
+o - Added a fade-in animation for article cards.
